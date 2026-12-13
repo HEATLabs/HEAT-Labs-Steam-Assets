@@ -12,6 +12,7 @@ HEAT Labs offers a wide range of tools and resources aimed at enhancing player k
 [*][b]Game News[/b] - Stay informed with curated updates, patch highlights, and notable developments related to World of Tanks: HEAT.
 [*][b]Asset Gallery[/b] - View and reference in-game assets such as Vehicles, Agents, Abilities, Backgrounds, Environments and many, many more. Chances are, if It's something in the game, you'll find it here.
 [*][b]Tournaments[/b] - Follow both community and officially run tournaments and events or look up legacy tournaments and events for results, matches and winners.
+[*][b]Game Mods[/b] - Explore community-created mods for World of Tanks: HEAT. Check out creators and their work, all in one place on HEAT Labs.
 [*][b]Discord Integration[/b] - Connect directly with the [b]HEAT Labs[/b] community through our Discord integration, enabling discussions, feedback, and collaboration all in one handy, easy to access place.
 [/list]
 [b]HEAT Labs[/b] is continuously evolving, with features expanding based on community feedback and ongoing development. We hope to see you become part of the [b]HEAT Labs[/b] community.
